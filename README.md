@@ -46,12 +46,12 @@ Total: **2,565** lines of code across **23** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 3 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 4 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 4 | 0 | 7 | 0 |
-| 360d | 2025-12-06 | 0 | 0 | 12 | 0 | 12 | 0 |
-| last720d | 2024-12-11 | 3 | 5 | 15 | 7 | 33 | 18 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 1 | 0 | 3 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last180d | 2026-06-05 | 0 | 0 | 4 | 0 | 7 | 0 |
+| 360d | 2025-12-07 | 0 | 0 | 12 | 0 | 12 | 0 |
+| last720d | 2024-12-12 | 3 | 5 | 15 | 7 | 33 | 18 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-conversation-extractor lives in the [x-cmd/install](
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:11:22Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:01:03Z._
