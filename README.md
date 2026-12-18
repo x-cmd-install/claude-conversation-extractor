@@ -36,7 +36,7 @@ Total: **2,565** lines of code across **23** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 698 · **Forks**: 96 · **Open issues**: 40 · **Contributors**: 2
+- **Stars**: 700 · **Forks**: 96 · **Open issues**: 40 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **2,565** lines of code across **23** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 1 | 0 | 4 | 0 |
-| last180d | 2026-06-20 | 0 | 0 | 3 | 0 | 7 | 0 |
-| 360d | 2025-12-22 | 0 | 0 | 12 | 0 | 12 | 0 |
-| last720d | 2024-12-27 | 3 | 5 | 15 | 7 | 33 | 18 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 3 | 0 | 7 | 0 |
+| 360d | 2025-12-23 | 0 | 0 | 12 | 0 | 12 | 0 |
+| last720d | 2024-12-28 | 3 | 5 | 15 | 7 | 33 | 18 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for claude-conversation-extractor lives in the [x-cmd/install](
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:01:44Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:03:26Z._
